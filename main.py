@@ -15,11 +15,12 @@ def main():
         6: square root (sqrt)\n""")
 
         # Grabs the choice from the user
-        choice = input("What operation would you like to do (choose a number between 1 and 6)? > ")
+        choice = str(input("What operation would you like to do (choose a number between 1 and 6)? > "))
 
         # Tests if the input is really an option
         if choice not in ["1", "2", "3", "4", "5", "6"]:
             print("You must choose something between 1 and 6!")
+            continue
 
         # if/else statements for every operation
 
@@ -74,8 +75,8 @@ def main():
 
         # Asks if the user wants to exit the application
         while True:
-            wants_to_exit = str(input("Do you want to exit the application?"
-            "(Y = Yes | N = No) > "))
+            wants_to_exit = str(input("""Do you want to exit the application?
+(Y = Yes | N = No) > """)).upper()
 
             if wants_to_exit not in ["Y", "N"]:
                 print("You must say Y (Yes) or N (No)!")

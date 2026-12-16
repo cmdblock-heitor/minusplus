@@ -15,7 +15,7 @@ def multiplication(a, b):
 
 def division(a, b):
     if b == 0:
-        return "ERR: CANNOT DIVIDE BY ZERO"
+        return "Error: Cannot divide by zero! Try using another number"
     else:
         return a / b
 
@@ -24,7 +24,7 @@ def power(a, b):
 
 def sqrt(a):
     if a < 0:
-        return None, ("ERR: THERE IS NO REAL SQRT FOR NEGATIVE NUMBERS")
+        return None, ("Error: Cannot calculate the square root of negative numbers! Try using anything but negative numbers.")
     elif a == 0:
         return 0
     else:

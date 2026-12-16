@@ -8,7 +8,7 @@
 You can get the latest code version [Here](https://github.com/cmdblock-heitor/minusplus/releases), or cloning the repository. Keep reading this document to know more.
 
 ## About:
-**MinusPlus** is a Showcase Project totally written in python, without any kind of external libraries (such as Numpy, Colorama, etc), with a main objective of teaching the developer, and in second doing math. It was made by me in a random night, and the name "MinusPlus" was also randomly choosen.
+**MinusPlus** is a Showcase Project totally written in python, without any kind of external libraries (such as `Numpy`, `Colorama`, etc. Only such internal ones, such as `time` or `os`, but without any mathematic one, even `math`), with a main objective of teaching the developer, and in second doing math. It was made by me in a random night, and the name "MinusPlus" was also randomly choosen.
 
 ## Features:
 1. Basic arithmetic operations
@@ -22,9 +22,9 @@ You can get the latest code version [Here](https://github.com/cmdblock-heitor/mi
 First of all, you must clone this repository:
 ```git
 git clone www.github.com/cmdblock-heitor/minusplus.git
+cd minusplus
 ``` 
-Then `cd minusplus`.
-Once you cloned and moved to the directory, no need to run the `pip -r install` command! As said before, this project doesn't use any libraries, so no need to run this command!
+Once you cloned and moved to the directory, no need to run the `pip -r install` command! As said before, this project doesn't use any external libraries, so no need to run this command!
 So, without the use of the pip command, you can simply execute the `main.py`, by running:
 ```python
 python main.py
