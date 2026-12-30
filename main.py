@@ -1,6 +1,6 @@
 def main():
     while True:
-        from src import math # Imports the used module
+        from src.core import math as math # Imports the used module
 
         ######################
         # choosing operation #
@@ -12,14 +12,16 @@ def main():
         3: multiplication (*)\n
         4: division (/)\n
         5: power (**)\n
-        6: square root (sqrt)\n""")
+        6: square root (sqrt)\n
+        7: absolute (abs)\n
+        8: factorial (n!)\n""")
 
         # Grabs the choice from the user
-        choice = str(input("What operation would you like to do (choose a number between 1 and 6)? > "))
+        choice = str(input("What operation would you like to do (choose a number between 1 and 8)? > "))
 
         # Tests if the input is really an option
-        if choice not in ["1", "2", "3", "4", "5", "6"]:
-            print("You must choose something between 1 and 6!")
+        if choice not in ["1", "2", "3", "4", "5", "6", "7", "8"]:
+            print("You must choose something between 1 and 8!")
             continue
 
         # if/else statements for every operation
@@ -72,6 +74,19 @@ def main():
             sqrt_a = float(input("Inform the A number for square root: "))
 
             print(math.sqrt(sqrt_a))
+
+        # Absolute 
+        if choice == "7":
+
+            abs_a = float(input("Inform the A number for absolute: "))
+
+            print(math.abs_value(abs_a))
+
+        if choice == "8":
+            
+            factorial_n = int(input("Inform the N number for factorial: "))
+            
+            print(math.factorial(factorial_n))
 
         # Asks if the user wants to exit the application
         while True:
